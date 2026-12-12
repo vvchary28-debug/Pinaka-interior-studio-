@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PINAKA Interior Designers Studio | Tandur</title>
+
+<meta name="description" content="PINAKA Interior Designers Studio in Tandur, Telangana. Interior Design, Civil and Structural Design. Call 8886254770.">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3ed;
+    color: #252820;
+}
+
+/* HEADER */
+
+header {
+    background: #191c17;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.logo span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+    color: #b6b99c;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 13px;
+}
+
+/* HERO */
+
+.hero {
+    height: 600px;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 75px;
+    letter-spacing: 10px;
+}
+
+.hero h2 {
+    font-size: 20px;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background: #85866b;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    margin-top: 25px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #555941;
+}
+
+/* ABOUT */
+
+section {
+    padding: 80px 9%;
+}
+
+.section-title {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-family: Georgia, serif;
+}
+
+.about {
+    text-align: center;
+    background: #fff;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #666;
+}
+
+/* SERVICES */
+
+.services {
+    background: #eae9e1;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #777;
+    line-height: 1.7;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: #fff;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #252923;
+    color: white;
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #ddd;
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171916;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+footer h2 {
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 16px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px #0003;
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 11px;
+    }
+
+    .hero {
+        height: 520px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+        letter-spacing: 5px;
+    }
+
+    .hero h2 {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    .service-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+PINAKA
+<span>INTERIOR DESIGNERS STUDIO</span>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+<div>
+
+<h1>PINAKA</h1>
+
+<h2>INTERIOR DESIGNERS STUDIO</h2>
+
+<p>Designing Spaces. Creating Experiences.</p>
+
+<a href="#contact" class="btn">GET IN TOUCH</a>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2 class="section-title">ABOUT PINAKA</h2>
+
+<p>
+Welcome to PINAKA Interior Designers Studio.
+
+We believe every space deserves a beautiful design.
+Our vision is to transform ordinary spaces into
+extraordinary experiences through creativity,
+modern architecture and thoughtful planning.
+
+We provide interior design, civil and structural
+design solutions in Tandur, Telangana.
+</p>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<h2 class="section-title">OUR SERVICES</h2>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>Interior Design</h3>
+<p>Modern, luxury and elegant interior design solutions.</p>
+</div>
+
+<div class="card">
+<h3>Residential Interiors</h3>
+<p>Beautiful and comfortable home interior designs.</p>
+</div>
+
+<div class="card">
+<h3>Commercial Interiors</h3>
+<p>Professional office and commercial space designs.</p>
+</div>
+
+<div class="card">
+<h3>Civil & Structural Design</h3>
+<p>Creative and practical civil and structural design solutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+<h2 class="section-title">OUR DESIGN INSPIRATION</h2>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Living room interior">
+
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="Modern interior">
+
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900" alt="Interior design">
+
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900" alt="Luxury home interior">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">CONTACT US</h2>
+
+<p><b>PINAKA INTERIOR DESIGNERS STUDIO</b></p>
+
+<p>📍 Tandur, Telangana, India</p>
+
+<p>📞 8886254770</p>
+
+<a href="tel:8886254770" class="btn">
+CALL NOW
+</a>
+
+<br>
+
+<a href="https://wa.me/918886254770"
+class="btn" target="_blank">
+WHATSAPP US
+</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>PINAKA</h2>
+
+<p>INTERIOR DESIGNERS STUDIO</p>
+
+<p>© 2026 PINAKA. All Rights Reserved.</p>
+
+</footer>
+
+<a href="https://wa.me/918886254770"
+class="whatsapp" target="_blank">
+WhatsApp
+</a>
+
+<script>
+
+// PINAKA WEBSITE JAVASCRIPT
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    console.log("Welcome to PINAKA Interior Designers Studio");
+
+});
+
+</script>
+
+</body>
+</html>
